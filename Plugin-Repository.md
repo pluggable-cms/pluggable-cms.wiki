@@ -1,0 +1,1 @@
+Plugin repository is a service that lists available plugins for the Pluggable CMS. 
